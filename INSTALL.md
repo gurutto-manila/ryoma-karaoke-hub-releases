@@ -10,6 +10,8 @@ Open the [latest release](https://github.com/gurutto-manila/ryoma-karaoke-hub-re
 
 For a normal in-place update, open **Settings → About → App updates**. If the installer download is incomplete, use the MSI from **Assets** to upgrade the existing installation.
 
+The current Windows MSI has no Authenticode signature. Windows may display **Unknown publisher**. Download from this repository and verify the MSI against **SHA256SUMS.txt** before opening it.
+
 ## macOS
 
 1. Quit Ryoma and open the macOS `.dmg`.
