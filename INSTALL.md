@@ -44,7 +44,7 @@ Use **Dashboard → About → App updates** for an in-app update. If Android rep
 
 ## Android Remote and Web Controller
 
-Install **Ryoma Karaoke Remote** on the phone that will control the Player. Connect the phone and Player to the same Wi-Fi, launch the Player, then use its join QR code or address. The same QR code opens the Web Controller in a phone browser. The Remote’s **App updates** option is in the song catalog and uses the paired, activated Player.
+Install **Ryoma Karaoke Remote** on the phone that will control the Player. Connect the phone and Player to the same Wi-Fi, launch the Player, then use its join QR code or address. The same QR code opens the Web Controller in a phone browser. The Android Remote displays its installed version below the app title. Use **App updates** in the song catalog to check for a new APK, or install the Remote APK from the latest release over your existing copy. The Web Remote displays its version in the browser and updates when you update the Player and reload the page.
 
 ## Verify your download
 
